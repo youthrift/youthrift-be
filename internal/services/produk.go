@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"be-comithrift/internal/models"
+	"be-youthrift/internal/models"
 
 	"gorm.io/gorm"
 )

@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"be-comithrift/internal/models"
+	"be-youthrift/internal/models"
 
 	"gorm.io/gorm"
 )

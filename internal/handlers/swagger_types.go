@@ -1,8 +1,8 @@
 package handlers
 
 import (
-	"be-comithrift/internal/models"
-	"be-comithrift/internal/services"
+	"be-youthrift/internal/models"
+	"be-youthrift/internal/services"
 )
 
 // ErrorDetail rincian objek kesalahan

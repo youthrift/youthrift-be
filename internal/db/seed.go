@@ -4,7 +4,7 @@ import (
 	"log"
 	"time"
 
-	"be-comithrift/internal/models"
+	"be-youthrift/internal/models"
 
 	"gorm.io/gorm"
 )
@@ -85,7 +85,7 @@ func SeedData(database *gorm.DB) error {
 	if infoCount == 0 {
 		info := models.InfoProgram{
 			NamaYayasan:         "Yayasan Peduli Insan Berbagi",
-			DeskripsiProgram:    "Program Tebar Cinta COMITHRIFT menyalurkan 100% keuntungan dan alokasi donasi thrift untuk pendidikan dan nutrisi anak yatim piatu.",
+			DeskripsiProgram:    "Program Tebar Cinta YOUTHRIFT menyalurkan 100% keuntungan dan alokasi donasi thrift untuk pendidikan dan nutrisi anak yatim piatu.",
 			InfoPembayaran:      "BCA 1234567890 a.n. Yayasan Peduli Insan / Mandiri 0987654321",
 			KontakWhatsappAdmin: "081234567890",
 		}
@@ -103,12 +103,12 @@ func SeedData(database *gorm.DB) error {
 		dummyProfiles := []models.ProfilPengguna{
 			{
 				IDPengguna: "00000000-0000-0000-0000-000000000001",
-				Nama:       "Admin Fiktif COMITHRIFT",
+				Nama:       "Admin Fiktif YOUTHRIFT",
 				Peran:      models.PeranAdmin,
 			},
 			{
 				IDPengguna: "00000000-0000-0000-0000-000000000002",
-				Nama:       "Relawan Fiktif COMITHRIFT",
+				Nama:       "Relawan Fiktif YOUTHRIFT",
 				Peran:      models.PeranRelawan,
 			},
 		}
@@ -136,7 +136,7 @@ func SeedData(database *gorm.DB) error {
 
 // ResetAndSeedAll membersihkan produk sampah dan pesanan lama, lalu mengisikan data produk thrift berkualitas tinggi
 func ResetAndSeedAll(database *gorm.DB) error {
-	log.Println("Memulai reset dan sinkronisasi penuh database COMITHRIFT...")
+	log.Println("Memulai reset dan sinkronisasi penuh database YOUTHRIFT...")
 
 	// 1. Bersihkan item_pesanan & pesanan terlebih dahulu (agar tidak bentrok foreign key)
 	if err := database.Exec("DELETE FROM item_pesanan").Error; err != nil {
@@ -163,14 +163,14 @@ func ResetAndSeedAll(database *gorm.DB) error {
 	// 4. Pastikan Profil Pengguna Admin & Relawan ada
 	admin := models.ProfilPengguna{
 		IDPengguna: "00000000-0000-0000-0000-000000000001",
-		Nama:       "Admin Fiktif COMITHRIFT",
+		Nama:       "Admin Fiktif YOUTHRIFT",
 		Peran:      models.PeranAdmin,
 	}
 	database.Save(&admin)
 
 	relawan := models.ProfilPengguna{
 		IDPengguna: "00000000-0000-0000-0000-000000000002",
-		Nama:       "Relawan Fiktif COMITHRIFT",
+		Nama:       "Relawan Fiktif YOUTHRIFT",
 		Peran:      models.PeranRelawan,
 	}
 	database.Save(&relawan)

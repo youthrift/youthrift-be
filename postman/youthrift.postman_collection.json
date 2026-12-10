@@ -1,8 +1,8 @@
 {
   "info": {
-    "_postman_id": "comithrift-backend-collection",
-    "name": "COMITHRIFT Backend API",
-    "description": "Koleksi Postman untuk pengujian REST API COMITHRIFT (Tabel 3.7 & Tabel 4.2 Proposal)",
+    "_postman_id": "youthrift-backend-collection",
+    "name": "YOUTHRIFT Backend API",
+    "description": "Koleksi Postman untuk pengujian REST API YOUTHRIFT (Tabel 3.7 & Tabel 4.2 Proposal)",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "item": [

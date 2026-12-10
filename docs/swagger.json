@@ -1,8 +1,8 @@
 {
     "swagger": "2.0",
     "info": {
-        "description": "REST API Backend untuk Platform Pemasaran Pakaian Bekas \u0026 Donasi Tebar Cinta (COMITHRIFT).",
-        "title": "COMITHRIFT Backend API",
+        "description": "REST API Backend untuk Platform Pemasaran Pakaian Bekas \u0026 Donasi Tebar Cinta (YOUTHRIFT).",
+        "title": "YOUTHRIFT Backend API",
         "contact": {
             "name": "Rafli Mochamad Ramadhan (Backend Developer)"
         },
