@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"be-youthrift/internal/models"
+	"be-comithrift/internal/models"
 
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"

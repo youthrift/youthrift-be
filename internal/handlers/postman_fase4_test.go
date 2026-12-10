@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"be-youthrift/internal/handlers"
-	"be-youthrift/internal/middleware"
-	"be-youthrift/internal/models"
-	"be-youthrift/internal/services"
+	"be-comithrift/internal/handlers"
+	"be-comithrift/internal/middleware"
+	"be-comithrift/internal/models"
+	"be-comithrift/internal/services"
 
 	"github.com/DATA-DOG/go-sqlmock"
 	"github.com/gofiber/fiber/v2"

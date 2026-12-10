@@ -7,7 +7,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"be-youthrift/internal/models"
+	"be-comithrift/internal/models"
 
 	"github.com/DATA-DOG/go-sqlmock"
 )

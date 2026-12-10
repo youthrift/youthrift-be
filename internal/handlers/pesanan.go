@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"strings"
 
-	"be-youthrift/internal/middleware"
-	"be-youthrift/internal/services"
+	"be-comithrift/internal/middleware"
+	"be-comithrift/internal/services"
 
 	"github.com/go-playground/validator/v10"
 	"github.com/gofiber/fiber/v2"

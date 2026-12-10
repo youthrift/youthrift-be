@@ -1,4 +1,4 @@
-module be-youthrift
+module be-comithrift
 
 go 1.26.1
 

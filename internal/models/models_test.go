@@ -3,7 +3,7 @@ package models_test
 import (
 	"testing"
 
-	"be-youthrift/internal/models"
+	"be-comithrift/internal/models"
 
 	"github.com/DATA-DOG/go-sqlmock"
 	"gorm.io/driver/postgres"

@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"be-youthrift/internal/models"
+	"be-comithrift/internal/models"
 
 	"github.com/gofiber/fiber/v2"
 	"github.com/golang-jwt/jwt/v5"

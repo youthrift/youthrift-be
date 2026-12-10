@@ -4,9 +4,9 @@ import (
 	"errors"
 	"log"
 
-	"be-youthrift/internal/middleware"
-	"be-youthrift/internal/models"
-	"be-youthrift/internal/services"
+	"be-comithrift/internal/middleware"
+	"be-comithrift/internal/models"
+	"be-comithrift/internal/services"
 
 	"github.com/gofiber/fiber/v2"
 )

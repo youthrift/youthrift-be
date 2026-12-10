@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"be-youthrift/internal/middleware"
-	"be-youthrift/internal/models"
+	"be-comithrift/internal/middleware"
+	"be-comithrift/internal/models"
 
 	"github.com/DATA-DOG/go-sqlmock"
 	"github.com/gofiber/fiber/v2"

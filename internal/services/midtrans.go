@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	"be-youthrift/internal/models"
+	"be-comithrift/internal/models"
 
 	"github.com/midtrans/midtrans-go"
 	"github.com/midtrans/midtrans-go/snap"
