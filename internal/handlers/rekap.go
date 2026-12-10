@@ -1,7 +1,7 @@
 package handlers
 
 import (
-	"be-comithrift/internal/services"
+	"be-youthrift/internal/services"
 
 	"github.com/gofiber/fiber/v2"
 )

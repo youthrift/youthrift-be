@@ -389,10 +389,10 @@ info:
   contact:
     name: Rafli Mochamad Ramadhan (Backend Developer)
   description: REST API Backend untuk Platform Pemasaran Pakaian Bekas & Donasi Tebar
-    Cinta (COMITHRIFT).
+    Cinta (YOUTHRIFT).
   license:
     name: MIT
-  title: COMITHRIFT Backend API
+  title: YOUTHRIFT Backend API
   version: "1.0"
 paths:
   /api/admin/donasi/penyaluran:

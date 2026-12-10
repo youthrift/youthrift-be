@@ -3,12 +3,12 @@ package main
 import (
 	"log"
 
-	"be-comithrift/internal/config"
-	"be-comithrift/internal/db"
+	"be-youthrift/internal/config"
+	"be-youthrift/internal/db"
 )
 
 func main() {
-	log.Println("== COMITHRIFT DATABASE RESET & SEED TOOL ==")
+	log.Println("== YOUTHRIFT DATABASE RESET & SEED TOOL ==")
 	cfg := config.LoadConfig()
 
 	gormDB, err := db.InitDB(cfg.DatabaseURL, cfg.Env)

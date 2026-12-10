@@ -1,4 +1,4 @@
--- Migrasi Skema Basis Data COMITHRIFT
+-- Migrasi Skema Basis Data YOUTHRIFT
 -- Sumber: Tabel 3.3 proposal & .agents/rules/20-data-model.md
 
 -- 1. Profil Pengguna (Akun dikelola oleh Supabase Auth)

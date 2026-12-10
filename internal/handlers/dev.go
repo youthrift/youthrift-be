@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"be-comithrift/internal/models"
+	"be-youthrift/internal/models"
 
 	"github.com/gofiber/fiber/v2"
 	"github.com/golang-jwt/jwt/v5"
@@ -36,7 +36,7 @@ func DevTokensHandler(db *gorm.DB, secret string) fiber.Handler {
 		if err := db.Where("peran = ?", models.PeranAdmin).First(&admin).Error; err != nil {
 			admin = models.ProfilPengguna{
 				IDPengguna: "00000000-0000-0000-0000-000000000001",
-				Nama:       "Admin Fiktif COMITHRIFT",
+				Nama:       "Admin Fiktif YOUTHRIFT",
 				Peran:      models.PeranAdmin,
 			}
 			db.Save(&admin)
@@ -47,7 +47,7 @@ func DevTokensHandler(db *gorm.DB, secret string) fiber.Handler {
 		if err := db.Where("peran = ?", models.PeranRelawan).First(&relawan).Error; err != nil {
 			relawan = models.ProfilPengguna{
 				IDPengguna: "00000000-0000-0000-0000-000000000002",
-				Nama:       "Relawan Fiktif COMITHRIFT",
+				Nama:       "Relawan Fiktif YOUTHRIFT",
 				Peran:      models.PeranRelawan,
 			}
 			db.Save(&relawan)

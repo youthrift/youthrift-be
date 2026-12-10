@@ -5,7 +5,7 @@ import (
 	"encoding/hex"
 	"testing"
 
-	"be-comithrift/internal/services"
+	"be-youthrift/internal/services"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

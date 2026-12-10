@@ -1,4 +1,4 @@
--- Rollback Skema Basis Data COMITHRIFT
+-- Rollback Skema Basis Data YOUTHRIFT
 DROP TABLE IF EXISTS info_program CASCADE;
 DROP TABLE IF EXISTS penyaluran_donasi CASCADE;
 DROP TABLE IF EXISTS item_pesanan CASCADE;

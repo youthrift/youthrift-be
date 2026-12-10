@@ -1,6 +1,6 @@
-// @title                      COMITHRIFT Backend API
+// @title                      YOUTHRIFT Backend API
 // @version                    1.0
-// @description                REST API Backend untuk Platform Pemasaran Pakaian Bekas & Donasi Tebar Cinta (COMITHRIFT).
+// @description                REST API Backend untuk Platform Pemasaran Pakaian Bekas & Donasi Tebar Cinta (YOUTHRIFT).
 // @contact.name               Rafli Mochamad Ramadhan (Backend Developer)
 // @license.name               MIT
 // @host                       localhost:8080
@@ -14,13 +14,13 @@ package main
 import (
 	"log"
 
-	_ "be-comithrift/docs"
-	"be-comithrift/internal/config"
-	"be-comithrift/internal/db"
-	"be-comithrift/internal/handlers"
-	"be-comithrift/internal/middleware"
-	"be-comithrift/internal/models"
-	"be-comithrift/internal/services"
+	_ "be-youthrift/docs"
+	"be-youthrift/internal/config"
+	"be-youthrift/internal/db"
+	"be-youthrift/internal/handlers"
+	"be-youthrift/internal/middleware"
+	"be-youthrift/internal/models"
+	"be-youthrift/internal/services"
 
 	"github.com/gofiber/fiber/v2"
 	"github.com/gofiber/fiber/v2/middleware/cors"
@@ -49,7 +49,7 @@ func main() {
 	}
 
 	app := fiber.New(fiber.Config{
-		AppName: "COMITHRIFT Backend API",
+		AppName: "YOUTHRIFT Backend API",
 	})
 
 	app.Use(recover.New())
@@ -127,7 +127,7 @@ func main() {
 	admin.Get("/rekap", middleware.RequireRole(gormDB, models.PeranAdmin), rekapHandler.GetRekap)
 	admin.Get("/rekap/", middleware.RequireRole(gormDB, models.PeranAdmin), rekapHandler.GetRekap)
 
-	log.Printf("COMITHRIFT API berjalan di port %s (%s)\n", cfg.Port, cfg.Env)
+	log.Printf("YOUTHRIFT API berjalan di port %s (%s)\n", cfg.Port, cfg.Env)
 	if err := app.Listen(":" + cfg.Port); err != nil {
 		log.Fatalf("Gagal menjalankan server: %v", err)
 	}
